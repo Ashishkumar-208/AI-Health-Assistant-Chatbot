@@ -5,7 +5,6 @@
 ![AI Health Chatbot](https://img.shields.io/badge/Version-1.0.0-purple?style=for-the-badge)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-green?style=for-the-badge&logo=fastapi)
 ![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)
-![Gemini](https://img.shields.io/badge/Gemini-1.5_Flash-orange?style=for-the-badge&logo=google)
 ![SQLite](https://img.shields.io/badge/SQLite-3-lightblue?style=for-the-badge&logo=sqlite)
 
 ---
