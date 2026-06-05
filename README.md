@@ -12,7 +12,7 @@
 
 ## ✨ Features
 
-- 🤖 **AI Health Chat** — Powered by Google Gemini 1.5 Flash
+- 🤖 **AI Health Chat** — Powered by GROQ API
 - 📅 **Appointment Management** — Book, view, reschedule and cancel appointments
 - 💬 **Chat History** — All conversations saved and organized
 - 👤 **Profile Management** — Update personal information and password
